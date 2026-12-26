@@ -1,0 +1,5 @@
+{
+  "name": "LTE Network Expert Pro",
+  "description": "Tableau de bord professionnel pour l'analyse des réseaux mobiles LTE, monitoring des KPIs et visualisation de l'architecture E-UTRAN/EPC.",
+  "requestFramePermissions": ["geolocation", "camera", "microphone"]
+}
